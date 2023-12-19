@@ -3,7 +3,7 @@
 ![Hiddify Manager logo](https://github.com/hiddify/Hiddify-Manager/assets/125398461/eeac9916-f57e-4eaf-96dd-f4ea029a8389)
 <!--
 ![Hiddify Logo](https://user-images.githubusercontent.com/125398461/227777845-a4d0f86b-faa2-4f2b-a410-4aa5f68bfe19.png)
-![Hiddify Manager logo](https://github.com/Xen-neX/Hiddify-Manager/assets/125398461/4831e4ab-fe8a-4741-81e4-472e4ee7351a)
+![Hiddify Manager logo](https://github.com/hiddify/Hiddify-Manager/assets/125398461/4831e4ab-fe8a-4741-81e4-472e4ee7351a)
 -->
  
 
@@ -77,7 +77,7 @@ Hiddify-Manager - это мощный и профессиональный наб
 
 <div align=center>
 
-<a href="https://github.com/hiddify/Hiddify-Manager/wiki/All-tutorials-and-videos"><img width="100%" alt="All tutorials and videos" src="https://github.com/Xen-neX/Hiddify-Manager/assets/125398461/c2a69673-77fd-4a1e-bd01-d3bd4ee54cc6" /></a>
+<a href="https://github.com/Xen-neX/Hiddify-Manager/wiki/All-tutorials-and-videos"><img width="100%" alt="All tutorials and videos" src="https://github.com/hiddify/Hiddify-Manager/assets/125398461/c2a69673-77fd-4a1e-bd01-d3bd4ee54cc6" /></a>
 
 
 
@@ -85,7 +85,7 @@ Hiddify-Manager - это мощный и профессиональный наб
 
 <!--
 <img src="https://user-images.githubusercontent.com/125398461/235845087-645212c1-097f-4f93-a924-7a40828891e7.png" />
-<img alt="All tutorials and videos" width="70%" src="https://github.com/Xen-neX/Hiddify-Manager/assets/125398461/e8924ab6-3198-49c2-ba2b-f8339c507d86">
+<img alt="All tutorials and videos" width="70%" src="https://github.com/hiddify/Hiddify-Manager/assets/125398461/e8924ab6-3198-49c2-ba2b-f8339c507d86">
 -->
 
 </div>
