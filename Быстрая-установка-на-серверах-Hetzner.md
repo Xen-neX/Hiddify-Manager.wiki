@@ -19,7 +19,7 @@ In the video below, all the steps are described in full detail. This video is in
 ![206861285-58832cec-a2a3-441e-91d4-8300d16584d6](https://user-images.githubusercontent.com/125398461/228821324-f873517a-a977-4370-8d35-fb56116f579f.png)
 </div>
 
-- Теперь скопируйте следующий код
+- Теперь скопируйте следующий код:
 
 ```
 #cloud-config
@@ -57,6 +57,6 @@ output: { all: "| tee -a /root/cloud-init-output.log" }
 
 Не забудьте подождать не менее 10 минут.
 
-- Теперь нам нужно установить домен. Нажмите на [эту ссылку](https://github.com/hiddify/hiddify-config/wiki/Guide-for-setting-up-the-domain-and-finalizing-the-installation), чтобы завершить установку.
+- Теперь нам нужно установить домен. Нажмите на [эту ссылку](https://github.com/Xen-neX/Hiddify-Manager/wiki/Guide-for-setting-up-the-domain-and-finalizing-the-installation), чтобы завершить установку.
 
-Чтобы максимально эффективно использовать эту панель, ознакомьтесь с этой [статьей](https://github.com/hiddify/hiddify-config/wiki/How-to-configure-Hiddify-Panel-properly).
+Чтобы максимально эффективно использовать эту панель, ознакомьтесь с этой [статьей](https://github.com/Xen-neX/hiddify-config/wiki/How-to-configure-Hiddify-Panel-properly).
