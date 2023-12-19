@@ -24,7 +24,7 @@
 
 ## Добро пожаловать на вики-страницу Hiffidy-Manager
 
-Hiddify-Manager - это мощный и профессиональный набор инструментов для борьбы с цензурой. Соответствующая и подробная информация о функциях и протоколах доступна [здесь в разделе кода](https://github.com/Xen-neX/Hiddify-Manager/blob/main/README.md). Эта страница содержит руководства по установке и обучению, связанные с этим проектом.
+Hiddify-Manager - это мощный и профессиональный набор инструментов для борьбы с цензурой. Соответствующая и подробная информация о функциях и протоколах доступна [здесь в разделе кода](https://github.com/Xen-neX/Hiddify-Manager/blob/main/README_ru.md). А данная страница содержит руководства по установке и использованию, связанные с этим проектом в целом.
 
 
 
@@ -37,21 +37,21 @@ Hiddify-Manager - это мощный и профессиональный наб
 ***
 
 ### Table of Contents
-- [Installation](#installation)
-  - [Easy and quick installation](#easy-and-quick-installation)
-  - [Typical installation](#typical-installation)
-- [All tutorials and videos](#all-tutorials-and-videos)
+- [Установка](#installation)
+  - [Простая и быстрая установка](#easy-and-quick-installation)
+  - [Обычная установка](#typical-installation)
+- [Все руководства и видео](#all-tutorials-and-videos)
 
 
 ***
 
 
-## Installation
+## Установка
 
 
-### Easy and quick installation
+### Простая и быстрая установка
 
-If you get your server directly from famous data centers; we made it easy and automated for you. In this method, the installation is done automatically very quickly and easily without the need for technical knowledge. Click on one of the buttons below to continue.
+Для тех случаев, когда вы собираетесь установить Hiddife-Manager на свой сервер, приобретённый у одного из известных дата-центров, мы упростили и автоматизировали процесс установки. В этом методе установка выполняется автоматически, очень быстро и легко, без необходимости технических знаний. Нажмите на одну из кнопок ниже, чтобы продолжить.
 
 <div align=center>
 
@@ -60,9 +60,9 @@ If you get your server directly from famous data centers; we made it easy and au
 </div>
 
 
-### Typical installation
+### Обычная установка
 
-To install on Ubuntu server, click the button below and follow the article.
+Для установки на сервер Ubuntu нажмите на кнопку ниже и следуйте информации в статье.
 
 <div align=center>
 
@@ -75,9 +75,11 @@ To install on Ubuntu server, click the button below and follow the article.
 
 
 
-## All tutorials and videos
+## Все руководства и видео
 
-All tutorial contents of this project are accessible in this page. Please find `pages` in the up-right corner on desktop or in the bottom of this page on mobile.
+Все учебные материалы этого проекта доступны на этой странице. Пожалуйста, найдите ссылки на эти материалы в правом верхнем углу данной страницы или в нижней части этой страницы, если вы смотрите через мобильное устройство.
+
+Кроме того, все учебники и видеоролики можно найти, нажав на изображение ниже.
 
 Also, all tutorials and videos can be accessed by clicking on the image below.
 </div>
