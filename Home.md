@@ -22,9 +22,9 @@
 
 <div dir="ltr" markdown="1">
 
-## Welcome to the wiki page of Hiddify-Manager
+## Добро пожаловать на вики-страницу Hiffidy-Manager
 
-Hiddify-Manager is a powerful and professional anti-censorship toolbox. The appropriate and detailed information of features and protocols are accessible [here in code section](https://github.com/hiddify/Hiddify-Manager/blob/main/README.md). This page contains installation and tutorial guides related to this project.
+Hiddify-Manager - это мощный и профессиональный набор инструментов для борьбы с цензурой. Соответствующая и подробная информация о функциях и протоколах доступна [здесь в разделе кода](https://github.com/Xen-neX/Hiddify-Manager/blob/main/README.md). Эта страница содержит руководства по установке и обучению, связанные с этим проектом.
 
 
 
