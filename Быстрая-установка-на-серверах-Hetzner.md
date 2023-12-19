@@ -40,7 +40,7 @@ runcmd:
 final_message: "The system is finally up, after $UPTIME seconds"
 output: { all: "| tee -a /root/cloud-init-output.log" }
 
-# Вы можете увидеть на сайте сгенерированную ссылку http://yourip/ или https://yourip.sslip.io в течение одного часа, после чего она исчезнет. 
+# Вы сможете увидеть на сайте сгенерированную ссылку типа http://yourip/ или https://yourip.sslip.io в течение одного часа, после чего она исчезнет. 
 ```
 
 - Вставьте приведенный выше код в место, показанное на картинке, и нажмите на кнопку CREATE & BUY NOW.
