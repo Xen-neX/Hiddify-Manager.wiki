@@ -49,3 +49,5 @@ output: { all: "| tee -a /root/cloud-init-output.log" }
 ![Group 1](https://user-images.githubusercontent.com/79760104/221190008-239cd200-4184-4c05-82ea-ff00a47e920e.jpg)
 
 4. Теперь нам нужно установить домен. Нажмите на [эту ссылку](https://github.com/Xen-neX/Hiddify-Manager/wiki/Guide-for-setting-up-the-domain-and-finalizing-the-installation), чтобы завершить установку.
+
+Чтобы максимально эффективно использовать эту панель, ознакомьтесь с этой [статьей](https://github.com/Xen-neX/Hiddify-Manager/wiki/How-to-configure-Hiddify-Panel-properly).
