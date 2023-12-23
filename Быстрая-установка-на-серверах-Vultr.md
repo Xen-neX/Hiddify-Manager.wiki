@@ -1,16 +1,18 @@
 <div dir="rtl">
 
-[**![flag_of_Iran](https://user-images.githubusercontent.com/125398461/234186932-52f1fa82-52c6-417f-8b37-08fe9250a55f.png) &nbsp;فارسی**](https://github.com/hiddify/hiddify-config/wiki/Vultr-%D9%86%D8%B5%D8%A8-%D8%B3%D8%B1%DB%8C%D8%B9-%D8%AF%D8%B1-%D9%88%D9%84%D8%AA%D8%B1)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/hiddify/hiddify-config/wiki/All-tutorials-and-videos"><img width="100" src="https://github.com/hiddify/hiddify-config/assets/125398461/8ac5b906-105c-4b98-acf5-0e12e39e33f6" /></a>
+<a href="https://github.com/Xen-neX/Hiddify-Manager/wiki/All-tutorials-and-videos"><img width="100" src="https://github.com/hiddify/hiddify-config/assets/125398461/8ac5b906-105c-4b98-acf5-0e12e39e33f6" /></a>
 </div>
 
-# Quick installation on Vultr Servers
+# Быстрая установка на серверах Vultr
 
 
-Complete installation training video
+Полное обучающее видео по установке
 
-In the video below, all the steps, including proxy installation and domain and subdomain settings, are described in full detail. This video is in Farsi and if you watch the steps you can get by that. We are considering making some English videos for non-Persian people. Till then you can visit this or follow the instructions in this article.
+В видео ниже подробно описаны все шаги, включая установку прокси, настройку доменов и поддоменов. Это видео на фарси,но если вы будете следить за шагами, то сможете с ним справиться. Мы рассматриваем возможность создания видео на английском языке для людей, не говорящих на персидском. До тех пор вы можете посетить это или следовать инструкциям в этой статье.
 
-For using Vultr site and services please use VPN Connection if you live in countries with sanctions enforced, otherwise your account will be closed.
+
+Для использования сайта и сервисов Vultr, пожалуйста, используйте VPN-соединение, если вы живете в странах, где действуют санкции, иначе ваш аккаунт будет закрыт.
+
 
 [![vultr](https://img.youtube.com/vi/hRRg10BURJI/maxresdefault.jpg)](https://www.youtube.com/watch?v=hRRg10BURJI)
 
