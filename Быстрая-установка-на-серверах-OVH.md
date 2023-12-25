@@ -1,4 +1,4 @@
-<div dir="rtl">
+****<div dir="rtl">
 
 <a href="https://github.com/hiddify/hiddify-config/wiki/All-tutorials-and-videos"><img width="100" src="https://github.com/hiddify/hiddify-config/assets/125398461/8ac5b906-105c-4b98-acf5-0e12e39e33f6" /></a>
 </div>
@@ -12,4 +12,4 @@
 
 # Этапы установки
 
-** ИНСТРУКЦИЯ В РАЗРАБОТКЕ**
+ИНСТРУКЦИЯ В РАЗРАБОТКЕ
